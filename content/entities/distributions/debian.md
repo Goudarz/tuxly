@@ -14,11 +14,11 @@ eolId: debian
 defaultDesktop: [GNOME]
 architectures: [x86_64]
 tags: [توزیع]
-currentVersion: '13.7'
-releasedAt: 2026-09-12
+currentVersion: '13.8'
+releasedAt: 2026-11-21
 eolAt: 2030-06-30
 wikidata: Q7715973
-versionCheckedAt: 2026-10-12
+versionCheckedAt: 2026-12-14
 ---
 
 دبیان از سال ۱۹۹۳ وجود دارد و هیچ شرکتی مالکش نیست، یک پروژهٔ کاملاً

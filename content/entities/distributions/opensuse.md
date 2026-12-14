@@ -14,11 +14,11 @@ eolId: opensuse
 defaultDesktop: [KDE Plasma, GNOME]
 architectures: [x86_64]
 tags: [توزیع]
-currentVersion: '16.0'
-releasedAt: 2025-10-01
-eolAt: 2027-10-31
+currentVersion: '16.1'
+releasedAt: 2026-11-03
+eolAt: 2028-11-30
 wikidata: Q16691
-versionCheckedAt: 2026-10-12
+versionCheckedAt: 2026-12-14
 ---
 
 اوپن‌سوزه دو نسخهٔ کاملاً متفاوت دارد. Leap مدل انتشار ثابت دارد و
